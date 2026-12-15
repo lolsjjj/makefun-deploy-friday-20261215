@@ -1,0 +1,1 @@
+Deployed Friday at 5:00. By 5:01 I was the on-call, the incident, and the postmortem.
